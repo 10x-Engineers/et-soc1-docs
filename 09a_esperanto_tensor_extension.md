@@ -28,7 +28,6 @@ The following figures show examples of 2D and 3D matrix multiplication.
 
 
 
-**9.** **Esperanto** **Tensor** **Extension** **Tensor** **Instructions** **and** **Matrix** **Multiply** **Operations**
 
 The tensor co-processor is tightly coupled to a hart such that tensor instructions are part of the instruction stream of the hart,
 but their effects do not follow the program order of the hart. As a consequence, tensor operations cannot be interrupted, and
@@ -100,7 +99,6 @@ for (k = 0; k < K; k += R)
 ```
 
 
-**9.** **Esperanto** **Tensor** **Extension** **Tensor** **Control** **and** **Status** **Registers**
 
 The tensor extension provides a set of interleaving tensor load instructions that load a KxN matrix from memory, transform
 the elements, and write a matrix (K/R)x(N*R) to the L1SCP buffer, where the element layout matches what the matrix multiplication instructions expect.
@@ -159,7 +157,6 @@ which will cause the computation of a mask that will be written into the tensor_
 
 
 
-**9.** **Esperanto** **Tensor** **Extension** **Tensor** **Control** **and** **Status** **Registers**
 
 
 **Figure** **9-3** **Tensor** **Mask** **Register** **Bit** **Assignments**
@@ -204,7 +201,6 @@ The semantics of this register are as follows:
 
 
 
-**9.** **Esperanto** **Tensor** **Extension** **Tensor** **Control** **and** **Status** **Registers**
 
 ```
 srow = SROW;
@@ -268,7 +264,6 @@ accesses fall within the 2D array and which outside of it, as shown in tensor_ma
 
 
 
-**9.** **Esperanto** **Tensor** **Extension** **Tensor** **Control** **and** **Status** **Registers**
 
 The semantics of this register are as follows:
 
@@ -338,7 +333,6 @@ addresses will be read from memory.
 
 
 
-**9.** **Esperanto** **Tensor** **Extension** **Tensor** **Control** **and** **Status** **Registers**
 
 Reading the tensor_coop register returns a value of 0.
 
@@ -405,7 +399,6 @@ WARL ILLT IVNT TMF ILLTP LF L1SCPDIS FCCO WARL IV WARL
 
 
 
-**9.** **Esperanto** **Tensor** **Extension** **Tensor** **Control** **and** **Status** **Registers**
 
 **Table** **9-6** **Tensor** **Error** **Bit** **Descriptions**
 
@@ -444,7 +437,6 @@ WARL ILLT IVNT TMF ILLTP LF L1SCPDIS FCCO WARL IV WARL
 
 
 
-**9.** **Esperanto** **Tensor** **Extension** **Tensor** **Instructions**
 #### **9.3 Tensor Instructions**
 
 The Tensor instructions are divided into the following categories:
@@ -498,9 +490,7 @@ column in the table below.
 
 
 
-**9.** **Esperanto** **Tensor** **Extension** **Tensor** **Instructions**
 
-**Table** **9-7** **Definition** **of** **Tensor** **Instruction** **Extensions** **(Continued)**
 
 
 
@@ -538,7 +528,6 @@ Each of these categories is described in the following subsections.
 
 
 
-**9.** **Esperanto** **Tensor** **Extension** **Tensor** **Instructions**
 **9.3.1** **Tensor** **Load** **Instructions**
 
 
@@ -617,7 +606,6 @@ _TensorStore_ instructions use x31 as an implicit source register. The value rea
 
 
 
-**9.** **Esperanto** **Tensor** **Extension** **Tensor** **Instruction** **Descriptions**
 
 **Figure** **9-9** **x31** **Source** **Register** **Bit** **Assignments** **—** **TensorStore** **Operations**
 

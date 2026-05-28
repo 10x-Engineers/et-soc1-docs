@@ -74,7 +74,6 @@ A gather or scatter operation is interrupted when execution traps due to:
 
 
 
-**3.** **Esperanto** **SIMD** **Extensions** **Denormal** **Handling**
 
 When a gather or scatter instruction executes successfully the value of GSC_PROGRESS is set to 0.
 
@@ -137,7 +136,6 @@ For some instructions, the 256-bit floating point register is viewed as containi
 **Esperanto** **Programmer's** **Reference** **Manual**
 
 
-**3.** **Esperanto** **SIMD** **Extensions** **Floating** **Point** **Register** **Objects**
 **3.6.2** **256-bit** **Floating** **Point** **Register** **Viewed** **as** **Sixteen** **16-bit** **Objects**
 
 
@@ -193,9 +191,7 @@ For some instructions, the 256-bit floating point register is viewed as containi
 
 
 
-**3.** **Esperanto** **SIMD** **Extensions** **Mask** **Bit** **Naming**
 
-**Table** **3-3** **256-bit** **Floating** **Point** **Register** **Configured** **as** **Thirty-two** **8-bit** **Fields** **(Continued)**
 
 |Register Field|Register Bits|Col3|Register Field|Register Bits|
 |---|---|---|---|---|

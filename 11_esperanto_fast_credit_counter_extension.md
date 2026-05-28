@@ -45,7 +45,6 @@ WARL MASK0
 
 
 
-**11.** **Esperanto** **Fast** **Credit** **Counter** **Extension** **CREDINC1** **ESR**
 #### **11.2 CREDINC1 ESR**
 
 Credit increment 1 register. It is a read/write register with user mode privileges.
@@ -117,7 +116,6 @@ Credit increment 3 register. It is a read/write register with user mode privileg
 **Esperanto** **Programmer's** **Reference** **Manual**
 
 
-**11.** **Esperanto** **Fast** **Credit** **Counter** **Extension** **FCC** **CSR**
 
 **Table** **11-5** **CREDINC3** **Register** **Bit** **Descriptions**
 
@@ -170,7 +168,6 @@ This register resides at offset address 0xCC0. It is a read-only register with u
 
 
 
-**11.** **Esperanto** **Fast** **Credit** **Counter** **Extension** **FCCNB** **CSR**
 
 **Table** **11-7** **FCCNB** **Register** **Bit** **Descriptions**
 

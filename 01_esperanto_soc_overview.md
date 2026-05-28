@@ -55,7 +55,6 @@ Endpoint, and dual-mode operation
 
 
 
-**1.** **Esperanto** **SoC** **Overview** **SoC** **Hierarchy**
 #### **1.2 SoC Hierarchy**
 
 The ET-Minion core is the base computing component of the ET-SoC-1 device. Each ET-Minion core contains an eight-lane
@@ -85,7 +84,6 @@ each block in the diagram.
 
 
 
-**1.** **Esperanto** **SoC** **Overview** **SoC** **Hierarchy**
 
 
 Minion Core
@@ -132,7 +130,6 @@ For more information on the hardware architecture of the ET-SoC-1, refer to the 
 
 
 
-**1.** **Esperanto** **SoC** **Overview** **ET-Minion** **Privileged** **Architecture**
 #### **1.3 ET-Minion Privileged Architecture**
 
 The ET-Minion core implements a variant of the RISC-V machine and supervisor ISA v1.11. The deviations from the specification are listed below:
@@ -194,9 +191,7 @@ and scause: the most significant bit is set if the trap was caused by an interru
 
 
 
-**1.** **Esperanto** **SoC** **Overview** **ET-Minion** **Privileged** **Architecture**
 
-**Table** **1-1** **ET-SoC-1** **Exceptions** **and** **Interrupts** **(Continued)**
 
 |Interrupt|Exception Code|Description|
 |---|---|---|
@@ -241,9 +236,7 @@ which trap is taken and reported in mcause/scause:
 
 
 
-**1.** **Esperanto** **SoC** **Overview** **ET-Minion** **Privileged** **Architecture**
 
-**Table** **1-2** **Exception** **Priority** **Order** **(Continued)**
 
 
 
@@ -304,7 +297,6 @@ shown below:
 
 
 
-**1.** **Esperanto** **SoC** **Overview** **ET-Minion** **Privileged** **Architecture**
 
 
 **Table** **1-3** **ET-SoC-1** **Hardware** **Performance** **Counters**
@@ -339,9 +331,7 @@ shown below:
 
 
 
-**1.** **Esperanto** **SoC** **Overview** **ET-Minion** **Privileged** **Architecture**
 
-**Table** **1-3** **ET-SoC-1** **Hardware** **Performance** **Counters** **(Continued)**
 
 |Value|Name|Meaning|
 |---|---|---|
@@ -396,9 +386,7 @@ program different events for a counter, the counter will count the events progra
 
 
 
-**1.** **Esperanto** **SoC** **Overview** **USB** **and** **DMA** **Peripheral** **Address** **Relocation**
 
-**Table** **1-4** **Neighborhood-Related** **Events** **on** **mhpmevent7** **and** **mhpmevent8** **(Continued)**
 
 |Value|Name|Meaning|
 |---|---|---|
@@ -438,7 +426,6 @@ shown. The green areas represent the other segments of the 40-bit address space.
 
 
 
-**1.** **Esperanto** **SoC** **Overview** **USB** **and** **DMA** **Peripheral** **Address** **Relocation**
 
 
 40-bit Address Space
@@ -482,7 +469,6 @@ For more information, refer to Section 15.1.2.10 “Peripheral Subregion — USB
 
 
 
-**1.** **Esperanto** **SoC** **Overview** **Memory** **Shire**
 **1.4.3** **Register** **Access** **Restrictions**
 
 
@@ -535,7 +521,6 @@ These sensors are distributed throughout the die as shown in Figure 1-9.
 
 
 
-**1.** **Esperanto** **SoC** **Overview** **Process,** **Voltage,** **and** **Temperature** **Monitoring**
 
 
 **Figure** **1-3** **Voltage,** **Temperature,** **and** **Process** **Monitors** **in** **the** **ET-SoC-1**

@@ -39,9 +39,7 @@ Table 6-1 shows a list of Esperanto packed integer instructions.
 **Esperanto** **Programmer's** **Reference** **Manual**
 
 
-**6.** **Esperanto** **Packed-Integer** **(PI)** **Instructions** **Packed** **Integer** **Instruction** **Details**
 
-**Table** **6-1** **Definition** **of** **Packed** **Integer** **Instructions** **(Continued)**
 
 |Instruction<br>Mnemonic|Description|
 |---|---|

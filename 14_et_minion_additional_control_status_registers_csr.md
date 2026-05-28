@@ -78,7 +78,6 @@ stalled.
 
 
 
-**14.** **ET-Minion** **Additional** **Control/Status** **Regis-** **EXCL_MODE**
 
 A hart writes a 1 to acquire exclusive access of the core and writes a 0 to release its hold of the core.
 

@@ -24,7 +24,6 @@ Table 4-1 shows a list of Esperanto SIMD Mask instructions.
 
 
 
-**4.** **Mask** **SIMD** **Instructions** **SIMD** **Mask** **Instructions** **—** **Assembly** **and** **Semantics**
 #### **4.1 SIMD Mask Instructions — Assembly and Semantics**
 
 The following pages show the instruction acronym, name, format, and operation of each Mask instruction extension.

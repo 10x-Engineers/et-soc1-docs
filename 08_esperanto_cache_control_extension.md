@@ -56,7 +56,6 @@ The ET-SoC-1 supports the Machine, Supervisor, and User modes of operation. Howe
 
 
 
-**8.** **Esperanto** **Cache** **Control** **Extension** **Definition** **of** **Cache** **Control** **Instructions**
 
 
 **Table** **8.1** **Cache** **Control** **Instruction** **Execution** **Per** **Operating** **Mode**
@@ -116,9 +115,7 @@ Control Pseudo-instructions”.
 
 
 
-**8.** **Esperanto** **Cache** **Control** **Extension** **Cache** **Control** **Registers**
 
-**Table** **8-2** **Definition** **of** **Cache** **Control** **Instructions** **(Continued)**
 
 |Instruction Mnemonic|Description|
 |---|---|
@@ -186,7 +183,6 @@ operation:
 
 
 
-**8.** **Esperanto** **Cache** **Control** **Extension** **Cache** **Control** **Registers**
 
  - Split mode (C1). When the D1Split bit is 1 and the SCPEnable bit is 0, the L1 data cache is hard-partitioned across the two
 harts and each hart can only access its own partition. In the first Esperanto implementation, hart0 will have access to sets 0
@@ -268,7 +264,6 @@ _ucache_control_ . The _ucache_control_ register is formatted as shown below:
 
 
 
-**8.** **Esperanto** **Cache** **Control** **Extension** **Cache** **Control** **Registers**
 
 **Table** **8-5** **ucache_control** **Register** **Bit** **Descriptions**
 
@@ -313,7 +308,6 @@ _•_ _EvictVA_
 
 
 
-**8.** **Esperanto** **Cache** **Control** **Extension** **Cache** **Control** **Pseudo-instructions**
 
 _•_ _FlushVA_
 

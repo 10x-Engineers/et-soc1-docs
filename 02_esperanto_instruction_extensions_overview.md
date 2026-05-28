@@ -55,9 +55,7 @@ Table 2-1 defines each type of Esperanto instruction extension.
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Naming**
 
-**Table** **2-1** **Instruction** **Extension** **Definitions** **(Continued)**
 
 
 |Acronym|Group|Definition|
@@ -101,9 +99,7 @@ Table 2-1 defines each type of Esperanto instruction extension.
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Naming**
 
-**Table** **2-1** **Instruction** **Extension** **Definitions** **(Continued)**
 
 
 |Acronym|Group|Definition|
@@ -147,9 +143,7 @@ Table 2-1 defines each type of Esperanto instruction extension.
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Naming**
 
-**Table** **2-1** **Instruction** **Extension** **Definitions** **(Continued)**
 
 
 |Acronym|Group|Definition|
@@ -193,9 +187,7 @@ Table 2-1 defines each type of Esperanto instruction extension.
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Naming**
 
-**Table** **2-1** **Instruction** **Extension** **Definitions** **(Continued)**
 
 
 |Acronym|Group|Definition|
@@ -239,9 +231,7 @@ Table 2-1 defines each type of Esperanto instruction extension.
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Naming**
 
-**Table** **2-1** **Instruction** **Extension** **Definitions** **(Continued)**
 
 
 |Acronym|Group|Definition|
@@ -285,9 +275,7 @@ Table 2-1 defines each type of Esperanto instruction extension.
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Naming**
 
-**Table** **2-1** **Instruction** **Extension** **Definitions** **(Continued)**
 
 
 |Acronym|Group|Definition|
@@ -327,7 +315,6 @@ Table 2-1 defines each type of Esperanto instruction extension.
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Field** **Nomenclature**
 #### **2.2 Instruction Field Nomenclature**
 
 In each instruction extension there are fields that define the source and destination for the operation. For example, “rs1” and
@@ -375,7 +362,6 @@ instructions formats to simplify decoding. The immediate values shown are always
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Extension** **Encoding**
 #### **2.4 Instruction Extension Encoding**
 
 Table 2-2 shows the encoding of Esperanto instruction extension for the Packed Single, Packed Integer, Atomic, and Mask
@@ -444,9 +430,7 @@ instructions.
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Extension** **Encoding**
 
-**Table** **2-2** **Encoding** **of** **Instruction** **Extensions** **(Continued)**
 
 
 |3 3 2 2 2 2 2 2 2 2 2 2<br>19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0<br>1 0 9 8 7 6 5 4 3 2 1 0|Col2|Col3|Col4|Col5|Col6|Col7|Col8|Col9|Name|Group|
@@ -485,9 +469,7 @@ instructions.
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Extension** **Encoding**
 
-**Table** **2-2** **Encoding** **of** **Instruction** **Extensions** **(Continued)**
 
 |3 3 2 2 2 2 2 2 2 2 2 2<br>19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0<br>1 0 9 8 7 6 5 4 3 2 1 0|Col2|Col3|Col4|Col5|Col6|Col7|Name|Group|
 |---|---|---|---|---|---|---|---|---|
@@ -520,9 +502,7 @@ Packed-Integer Instructions
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Extension** **Encoding**
 
-**Table** **2-2** **Encoding** **of** **Instruction** **Extensions** **(Continued)**
 
 |3 3 2 2 2 2 2 2 2 2 2 2<br>19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0<br>1 0 9 8 7 6 5 4 3 2 1 0|Col2|Col3|Col4|Col5|Col6|Col7|Col8|Name|Group|
 |---|---|---|---|---|---|---|---|---|---|
@@ -565,9 +545,7 @@ Mask Instructions
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Extension** **Encoding**
 
-**Table** **2-2** **Encoding** **of** **Instruction** **Extensions** **(Continued)**
 
 
 Atomic Instructions
@@ -599,9 +577,7 @@ Atomic Instructions
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Extension** **Encoding**
 
-**Table** **2-2** **Encoding** **of** **Instruction** **Extensions** **(Continued)**
 
 
 |3 3 2 2 2 2 2 2 2 2 2 2<br>19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0<br>1 0 9 8 7 6 5 4 3 2 1 0|Col2|Col3|Col4|Col5|Col6|Col7|Col8|Name|Group|
@@ -640,9 +616,7 @@ Atomic Instructions
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Extension** **Encoding**
 
-**Table** **2-2** **Encoding** **of** **Instruction** **Extensions** **(Continued)**
 
 
 |3 3 2 2 2 2 2 2 2 2 2 2<br>19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0<br>1 0 9 8 7 6 5 4 3 2 1 0|Col2|Col3|Col4|Col5|Col6|Col7|Col8|Name|Group|
@@ -675,7 +649,6 @@ Atomic Instructions
 
 
 
-**2.** **Esperanto** **Instruction** **Extensions** **Overview** **Instruction** **Extension** **Encoding**
 
 
 

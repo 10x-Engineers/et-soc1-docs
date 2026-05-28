@@ -50,7 +50,6 @@ IPI_TRIGGER_CLEAR
 
 
 
-**13.** **Esperanto** **Inter-Processor** **Interrupt** **Facility** **IPI_TRIGGER_CLEAR** **ESR** **—** **Address** **0x01C0340098**
 
 **Table** **13-2** **IPI** **Trigger** **Clear** **Register** **Bit** **Descriptions**
 
